@@ -133,8 +133,8 @@ export async function spawnDemoEffects(world: World, cache: AssetCache): Promise
         loadEffect(cache, assets, 231).catch(() => null),
     ]);
     let entities = 0;
-    if (spark && spawnEffect(world, mesh, spark, 24, 23) !== null) entities++;
-    if (spell && spawnEffect(world, mesh, spell, 27, 25) !== null) entities++;
+    if (spark && spawnEffect(world, mesh, spark, 24, 24) !== null) entities++;
+    if (spell && spawnEffect(world, mesh, spell, 27, 24) !== null) entities++;
     return entities;
 }
 

@@ -107,7 +107,9 @@ client/
   players/creatures are re-spawned on `CreatureWalk`; smooth interpolation is
   not implemented.
 - Server `Animation`/`BodyAnimation` effects are not spawned in the session;
-  only the demo effects animate.
+  only the demo effects animate. Those demo effects are anchored to the two demo
+  player tiles; the effect anchoring formulas match the Rust reference (EFA
+  `left/top - center`, EPF `sheet centre + frame offset - 27`).
 - Player name tags, health bars, hover names, targeting and X-ray/translucency
   flags are not rendered.
 - Movement keys are global (`window` keydown) and remain active while the page
