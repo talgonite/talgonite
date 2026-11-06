@@ -1,0 +1,17 @@
+{
+    "extends": "@dylanebert/shallot/tsconfig.json",
+    "compilerOptions": {
+        "types": [
+            "node",
+            "vitest/globals",
+            "@webgpu/types"
+        ]
+    },
+    "include": [
+        "src",
+        "scripts",
+        "tests",
+        "vite",
+        "vite.config.ts"
+    ]
+}

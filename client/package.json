@@ -1,0 +1,31 @@
+{
+    "name": "talgonite-client",
+    "version": "0.0.0",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "dev": "vite --host 127.0.0.1",
+        "build": "vite build",
+        "preview": "vite preview --host 127.0.0.1",
+        "check": "tsc --noEmit",
+        "test": "vitest run",
+        "inspect": "tsx scripts/inspect.ts"
+    },
+    "dependencies": {
+        "@dylanebert/shallot": "0.10.3",
+        "fflate": "^0.8.2",
+        "svelte": "^5.46.4",
+        "typegpu": "~0.12.8",
+        "ws": "^8.22.1"
+    },
+    "devDependencies": {
+        "@sveltejs/vite-plugin-svelte": "^7.3.1",
+        "@types/node": "^26.6.5",
+        "@types/ws": "^8.18.2",
+        "@webgpu/types": "^0.1.74",
+        "tsx": "^4.20.0",
+        "typescript": "^7.0.2",
+        "vite": "^8.0.0",
+        "vitest": "^3.2.0"
+    }
+}

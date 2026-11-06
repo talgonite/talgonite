@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="icon" href="data:," />
+        <title>Talgonite</title>
+        <style>
+            * { box-sizing: border-box; margin: 0; }
+            html, body, canvas { width: 100%; height: 100%; }
+            body { overflow: hidden; background: #0b0a09; color: #e7ded0; font: 13px/1.4 ui-monospace, monospace; }
+            canvas { display: block; }
+            body, body * { user-select: none; -webkit-user-select: none; }
+        </style>
+    </head>
+    <body>
+        <canvas id="canvas"></canvas>
+        <script type="module">
+            import { runApp } from "@dylanebert/shallot";
+            import { TalgonitePlugin } from "./src/app";
+            import { hud } from "./src/ui/hud";
+
+            await runApp({ plugins: [TalgonitePlugin], ui: hud });
+        </script>
+    </body>
+</html>

@@ -6,6 +6,25 @@ This file provides architectural context and development guidelines for AI assis
 
 Talgonite is a Rust-based game client for [Darkages](https://www.darkages.com). The architecture separates concerns into three distinct layers: Bevy for game logic (ECS only), a standalone wgpu rendering library, and Slint for UI.
 
+## New shallot client
+
+A parallel TypeScript rewrite lives in `client/`. It reads the original Dark
+Ages `.dat` archives directly, uses shallot ECS + TypeGPU materials, and serves
+UI with Svelte. The Rust/Slint client remains the reference until the rewrite
+reaches parity.
+
+```bash
+cd client
+cp .env.example .env     # set TALGONITE_DA_DIR to a Dark Ages install
+npm install
+npm run dev              # http://127.0.0.1:5173/?map=1
+npm test
+```
+
+Architecture decisions, the asset mapping and the remaining phases are in
+`SHALLOT_MIGRATION.md`; client-specific commands and layout are in
+`client/README.md`.
+
 ## Build Commands
 
 ```bash

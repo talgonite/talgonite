@@ -1,5 +1,21 @@
 # Unreleased
 
+## shallot client foundation
+
+- Added `client/`, a TypeScript shallot + Svelte client that reads the original
+  Dark Ages `.dat` archives directly and renders the isometric map with shared
+  palette atlases and two material draws.
+- Added the unified sprite path: one R8 atlas and one material for players,
+  creatures and items, with a demo paper doll, animated creatures and an item.
+- Added the HEA darkness composite with ambient fallback for baked map lighting.
+- Added animated EFA/EPF effects on a shared RGBA effect atlas.
+- Added a live minimap rendered by a second shallot camera on its own canvas.
+- Added the login/session path: WebSocket↔TCP dev relay, Dark Ages packet
+  cipher and MD5 authenticator (verified against Rust golden vectors), login
+  handshake and session-driven player/creature/item spawning.
+- See `SHALLOT_MIGRATION.md` for the phased rewrite plan and
+  `client/HANDOFF.md` for current state and gaps.
+
 ## NPC dialog rich text
 
 NPC dialog text and menu options now support the same `{=c` colour codes as chat messages and profiles, and render bold (options bold+italic) by default.

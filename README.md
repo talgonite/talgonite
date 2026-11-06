@@ -7,6 +7,10 @@ Talgonite is a modern [Darkages](https://www.darkages.com) client. It fixes qual
 > [!IMPORTANT]
 > This client is in early development. Expect bugs and missing features.
 
+The next-generation TypeScript client is in [`client/`](client/) and uses
+[shallot](https://github.com/dylanebert/shallot). It reads the original Dark
+Ages `.dat` archives directly; see [`SHALLOT_MIGRATION.md`](SHALLOT_MIGRATION.md).
+
 ## Credits
 
 Thanks to [Chaos](https://github.com/Sichii/Chaos-Server) and [dalib](https://github.com/eriscorp/dalib). Their projects were a fantastic reference for how the original client's networking and file formats work.
